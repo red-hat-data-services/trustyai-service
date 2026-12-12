@@ -52,8 +52,9 @@ setuptools-scm==10.2.1 \
     --hash=sha256:a12c65e4041252231a30c0bf7fce9d45d1a330ac3d9acff958126f315d1a5dcb
     # via hatch-vcs
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
-tomlkit==0.15.1 \
-    --hash=sha256:bd43ad0b5790fd1be6cd4d3669eb38a9492eee5745cdb65a6df344dce2485b40
+tomlkit==0.15.3 \
+    --hash=sha256:a83ce6de3b648e68dd9b50aabadad749ba823eb58b1d026f3c0a283c4767a9c1 \
+    --hash=sha256:b3c3020ec1a4bd469d12e31fb4da938e7f6ba758cdbec3fd9047db63120eaf81
     # via hatchling
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
 trove-classifiers==2026.6.1.19 \
