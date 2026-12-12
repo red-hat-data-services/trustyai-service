@@ -102,8 +102,9 @@ mariadb==1.1.14 \
     --hash=sha256:cc44a11b3c3d90fe2700f2c014ce786a1c4cc9f3daa6bb58eb5f0b4d1b01bbfd
     # via trustyai-service (pyproject.toml)
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
-narwhals==2.24.0 \
-    --hash=sha256:ae5dba38aebfe266560b6280bc481060be3abfb8a9df9e0050b03cb7fae6019d
+narwhals==2.30.0 \
+    --hash=sha256:b46b33de7b34d75af41bfcb1e1c4cebf9f0426e2c5d1a72a88e57adae9ffefba \
+    --hash=sha256:ccd50c05e38f94ced64b2b0835c606d91f28d08b186dbec35e0a43a11a091dd5
     # via scikit-learn
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
 numpy==2.5.2 \
