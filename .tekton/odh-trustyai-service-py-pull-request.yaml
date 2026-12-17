@@ -42,7 +42,7 @@ spec:
   - name: build-args-file
     value: .konflux/base-images.conf
   - name: prefetch-input
-    value: '[{"type": "pip", "path": ".", "requirements_files": [".konflux/requirements.txt"], "requirements_build_files": [".konflux/requirements-build.txt"], "binary": {"arch": "x86_64,aarch64,ppc64le,s390x"}}]'
+    value: '[{"type": "pip", "path": ".", "requirements_files": [".konflux/requirements.txt"], "requirements_build_files": [".konflux/requirements-build.txt"], "binary": {"arch": "x86_64,aarch64"}}]'
   - name: build-source-image
     value: true
   - name: build-image-index
@@ -51,8 +51,6 @@ spec:
     value:
     - linux/x86_64
     - linux-m2xlarge/arm64
-    - linux/ppc64le
-    - linux/s390x
   - name: image-expires-after
     value: 30d
   - name: enable-slack-failure-notification
