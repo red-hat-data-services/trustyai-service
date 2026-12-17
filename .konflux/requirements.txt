@@ -95,11 +95,11 @@ joblib==1.5.3 \
     --hash=sha256:dad54821f9e52c36846c3a7cd086024d989bde78c71251543686099f56bccb4e
     # via scikit-learn
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
-mariadb==1.1.14 \
-    --hash=sha256:164756d26d8f37b141886e2414bd4bda899825856d3b4d16fdb4b0134673b294 \
-    --hash=sha256:81f65b8789c5d00c88a6371c706c5d88823d9a241bcf99450464c144179d4390 \
-    --hash=sha256:90bbb288202c068545e37b69565165e6b48735b56450ca37e461965c16a2d207 \
-    --hash=sha256:cc44a11b3c3d90fe2700f2c014ce786a1c4cc9f3daa6bb58eb5f0b4d1b01bbfd
+mariadb==1.1.15 \
+    --hash=sha256:53f3f939cfdd8a2db80978b19c6cfee37348239d8cfdc9cebb5ecc52fd318bc8 \
+    --hash=sha256:bc0145c472dbb00c47ce3529c7a228b7e46569c63cf52373cbb2159bc2ecff0e \
+    --hash=sha256:c229d0edff5cfc2e2f3b32a4b29fed70f85c709e45762ee0f05b5b6a5b64f830 \
+    --hash=sha256:ebb73def617b8c0a3fb0505abc8c7f4cf4b0e57b57deef77db1d9e0bacfb3afa
     # via trustyai-service (pyproject.toml)
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
 narwhals==2.24.0 \
