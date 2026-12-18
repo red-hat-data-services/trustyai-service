@@ -79,8 +79,9 @@ hyperframe==6.1.0 \
     --hash=sha256:ffc17cba64f162b035994fb9bd30e0dd5989d04432fbcb0391c83f9f15741f6f
     # via h2
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
-idna==3.18 \
-    --hash=sha256:ef9f0cfcb9f97cefb8032de04a8f49ce8674a16585f4df1fe12ce22918c57694
+idna==3.22 \
+    --hash=sha256:136575f565152762663bf6bd8c7f11b78fc2e31c9b7bc2305c5a7bc61b7788ed \
+    --hash=sha256:31a31af1332d71003834bba75d6ace36b5c68932a27e803d745d3fb0e78988e4
     # via anyio
     # from https://packages.redhat.com/api/pypi/public-rhai/cpu-torch2.13-el9.8-test/simple/
 isodate==0.7.2 \
